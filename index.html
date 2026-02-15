@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdelrahman Sayed | .NET Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader">
+  <div class="loader-content">
+    <h2>Loading...</h2>
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<header>
+  <nav class="navbar">
+    <h2 class="logo">Abdelrahman</h2>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle">🌙</button>
+      <button id="lang-toggle">AR</button>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <canvas id="particle-canvas"></canvas>
+  <div class="hero-content">
+    <img src="images/profile.jpg" class="profile-img">
+    <h1>Abdelrahman Sayed</h1>
+    <h3><span class="typed"></span></h3>
+    <a href="files/CV.pdf" class="btn" download="CV.pdf">Download CV</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <p>
+      I'm Abdelrahman Sayed, a passionate Full-Stack .NET Developer with strong focus on backend engineering 
+      and intelligent systems development. I build scalable web applications and secure RESTful APIs 
+      using modern .NET technologies.
+    </p>
+    <p>
+      Certified in CCNA and IT Specialist – Device Configuration & Management, 
+      giving me solid understanding of networking, infrastructure and system integration.
+    </p>
+    <p>
+      I developed complete production-ready systems including an Event Booking Platform,
+      AI-based Medical Diagnosis System, and NLP Sentiment Analysis model.
+      I focus on clean architecture, performance, and enterprise-level code quality.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="section">
+<h2>Technical Skills</h2>
+<div class="skills-grid">
+  <div class="skill-item">C#<div class="skill-progress"><span data-level="95%"></span></div></div>
+  <div class="skill-item">ASP.NET Core<div class="skill-progress"><span data-level="90%"></span></div></div>
+  <div class="skill-item">Entity Framework<div class="skill-progress"><span data-level="90%"></span></div></div>
+  <div class="skill-item">SQL Server<div class="skill-progress"><span data-level="85%"></span></div></div>
+  <div class="skill-item">LINQ<div class="skill-progress"><span data-level="85%"></span></div></div>
+  <div class="skill-item">RESTful APIs<div class="skill-progress"><span data-level="90%"></span></div></div>
+  <div class="skill-item">Authentication & Authorization<div class="skill-progress"><span data-level="85%"></span></div></div>
+  <div class="skill-item">Clean Architecture<div class="skill-progress"><span data-level="85%"></span></div></div>
+  <div class="skill-item">HTML5<div class="skill-progress"><span data-level="95%"></span></div></div>
+  <div class="skill-item">CSS3<div class="skill-progress"><span data-level="95%"></span></div></div>
+  <div class="skill-item">JavaScript<div class="skill-progress"><span data-level="90%"></span></div></div>
+  <div class="skill-item">Networking Fundamentals<div class="skill-progress"><span data-level="80%"></span></div></div>
+  <div class="skill-item">CCNA Concepts<div class="skill-progress"><span data-level="80%"></span></div></div>
+  <div class="skill-item">Machine Learning<div class="skill-progress"><span data-level="70%"></span></div></div>
+  <div class="skill-item">NLP<div class="skill-progress"><span data-level="70%"></span></div></div>
+  <div class="skill-item">Git & GitHub<div class="skill-progress"><span data-level="85%"></span></div></div>
+</div>
+</section>
+
+<section id="certificates" class="section">
+<h2>Certificates</h2>
+<div class="card-container">
+  <div class="card">
+    <h3>CCNAv7: Introduction to Networks</h3>
+    <p>Cisco Networking Academy – 2024</p>
+    <img src="images/cert2.jpg">
+  </div>
+  <div class="card">
+    <h3>CCNA –  Introduction to Networks</h3>
+    <p>Cisco Networking Academy – 2025</p>
+    <img src="images/cert3.jpg">
+  </div>
+  <div class="card">
+    <h3>IT Specialist – Device Configuration & Management</h3>
+    <p>Certiport / Pearson – 2025</p>
+    <img src="images/cert1.jpg">
+  </div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<h2>Projects</h2>
+<div class="project-filter">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="web">Web</button>
+  <button class="filter-btn" data-filter="ai">AI</button>
+  <button class="filter-btn" data-filter="nlp">NLP</button>
+</div>
+
+<div class="card-container">
+  <div class="card project" data-category="web">
+    <h3>EventHub Platform</h3>
+    <p>Full event booking management system built with ASP.NET Core, authentication, admin dashboard and database integration.</p>
+  </div>
+  <div class="card project" data-category="ai">
+    <h3>MediPredict AI</h3>
+    <p>Intelligent medical diagnosis platform predicting diseases based on patient symptoms using machine learning integration.</p>
+  </div>
+  <div class="card project" data-category="nlp">
+    <h3>SentimentScope NLP</h3>
+    <p>NLP-based sentiment analysis system classifying text into positive, negative or neutral categories.</p>
+  </div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Let's Connect</h2>
+<div class="contact-links">
+<a href="mailto:Abdo.sayed1234e@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+<a href="https://www.linkedin.com/in/abdel-rahman-sayed-68523a369" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+<a href="https://wa.me/201103910141" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Abdelrahman Sayed - All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
